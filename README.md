@@ -3,7 +3,6 @@
 ## Project Structure
 
 ```
-code/
 ├── FOPG_main_auto.R              # Main experiment: DR + classification on 11 datasets
 ├── SDR_B_Estimation_Experiment.R # Simulation: SDR direction B estimation accuracy
 ├── ntree_analysis.R              # Sensitivity analysis of ntree in KeRF kernel
